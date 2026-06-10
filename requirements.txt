@@ -1,0 +1,8 @@
+discord.py
+python-dotenv
+pillow
+requests
+psutil
+pandas
+openpyxl
+aiofiles>=23.1.0
